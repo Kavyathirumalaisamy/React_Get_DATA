@@ -1,0 +1,41 @@
+.container {
+  width: 80%;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+a {
+  text-decoration: none;
+  color: rgb(255, 0, 170);
+}
+
+.pagination {
+  margin-top: 20px;
+}
+
+button {
+  padding: 8px 12px;
+  margin-right: 5px;
+  border: none;
+  background-color: #ff00ea;
+  color: white;
+  cursor: pointer;
+}
+
+button.active {
+  background-color: #b3008c;
+}
